@@ -32,6 +32,14 @@ npm run build
 npm run start
 ```
 
+## Deploy to GitHub Pages
+
+The workflow builds a static export into `out/` and deploys it to GitHub Pages
+when changes are pushed to `main` or the workflow is run manually. Pull
+requests targeting `main` are build-checked without deployment. In the
+repository's **Settings → Pages**, set the build and deployment source to
+**GitHub Actions**.
+
 ## Project structure
 
 ```
