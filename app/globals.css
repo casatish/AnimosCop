@@ -1,0 +1,135 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---- Studio base ---- */
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: #09090b;
+  color: #f4f4f5;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+  user-select: none;
+}
+
+/* ---- Slim scrollbars ---- */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272d;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}
+
+/* ---- Range sliders ---- */
+input[type='range'] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 5px;
+  border-radius: 4px;
+  background: #27272d;
+  outline: none;
+  cursor: pointer;
+}
+input[type='range']::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 2px solid #6366f1;
+  box-shadow: 0 0 6px rgba(99, 102, 241, 0.45);
+  cursor: pointer;
+  transition: transform 0.12s ease;
+}
+input[type='range']::-webkit-slider-thumb:hover {
+  transform: scale(1.18);
+}
+input[type='range']::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 2px solid #6366f1;
+  box-shadow: 0 0 6px rgba(99, 102, 241, 0.45);
+  cursor: pointer;
+}
+input[type='range']::-moz-range-track {
+  height: 5px;
+  border-radius: 4px;
+  background: #27272d;
+}
+
+/* ---- Checkerboard (transparent preview) ---- */
+.checkerboard {
+  background-image: linear-gradient(
+      45deg,
+      #1c1c22 25%,
+      transparent 25%,
+      transparent 75%,
+      #1c1c22 75%
+    ),
+    linear-gradient(
+      45deg,
+      #1c1c22 25%,
+      transparent 25%,
+      transparent 75%,
+      #1c1c22 75%
+    );
+  background-color: #111115;
+  background-position: 0 0, 10px 10px;
+  background-size: 20px 20px;
+}
+
+/* ---- Viewport canvas ---- */
+#viewport-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  user-select: none;
+}
+
+/* ---- Studio pill toggle ---- */
+.studio-toggle {
+  position: relative;
+  width: 38px;
+  height: 20px;
+  border-radius: 9999px;
+  background-color: #27272d;
+  cursor: pointer;
+  transition: background-color 0.18s ease;
+  flex: none;
+}
+.studio-toggle.active {
+  background-color: #6366f1;
+}
+.studio-toggle::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background-color: #ffffff;
+  transition: transform 0.18s ease;
+}
+.studio-toggle.active::after {
+  transform: translateX(18px);
+}
