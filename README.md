@@ -1,6 +1,5 @@
 # AnimosCop — Animos Editor Replica
 
-A replica of the [animos.app](https://animos.app/editor) 3D showcase animation editor, built with:
 
 - **Next.js 14** (App Router, TypeScript)
 - **React 18**
@@ -24,6 +23,14 @@ npm run dev
 ```
 
 Then open http://localhost:3000.
+
+## Build
+
+```bash
+npm install
+npm run build
+npm run start
+```
 
 ## Project structure
 

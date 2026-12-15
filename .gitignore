@@ -1,9 +1,14 @@
 node_modules
-.next
+/.next.*/*
 .env
 .env*.local
 coverage
 *.log
 .DS_Store
 public/samples
-out/samples
+docs/samples
+.next
+node_modules
+.next
+docs
+out
