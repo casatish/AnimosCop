@@ -1,2 +1,0 @@
-- name: Next static build and export with HTML/JS minification
-  uses: tsg-iitkgp/next-build-export-action@v1.2.1
