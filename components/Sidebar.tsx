@@ -280,9 +280,7 @@ export default function Sidebar({
         </div>
       )}
 
-      <div className="shrink-0 px-3 py-1.5 border-t border-studio-border text-zinc-500 text-center" style={{ fontSize: '7pt' }}>
-        Copyright BM&amp;C Creative
-      </div>
+    
     </aside>
   );
 }
